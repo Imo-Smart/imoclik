@@ -1,0 +1,16 @@
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/controller/ImovelController.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/model/Anuncio.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/model/Pagamento.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/controller/TestController.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/repository/ContratoRepository.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/model/Contrato.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/config/SecurityConfig.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/repository/ImovelRepository.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/model/Foto.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/ImoclikApplication.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/service/UsuarioService.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/repository/UsuarioRepository.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/model/Usuario.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/controller/UsuarioController.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/model/Imovel.java
+/home/ubuntu/imoclik-backend/src/main/java/com/cmsbusiness/imoclik/service/ImovelServiceSimplificado.java
